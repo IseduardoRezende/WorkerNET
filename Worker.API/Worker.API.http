@@ -1,0 +1,42 @@
+@Worker.API_HostAddress = http://localhost:5294
+
+POST {{Worker.API_HostAddress}}/Order/Maça
+Accept: application/jso
+###
+
+POST {{Worker.API_HostAddress}}/Order/Pera
+Accept: application/json
+###
+
+
+POST {{Worker.API_HostAddress}}/Order/Uva
+Accept: application/json
+###
+
+
+POST {{Worker.API_HostAddress}}/Order/Guarana
+Accept: application/json
+###
+
+
+POST {{Worker.API_HostAddress}}/Order/Pizza
+Accept: application/json
+###
+
+
+POST {{Worker.API_HostAddress}}/Order/Arroz
+Accept: application/json
+###
+
+
+
+POST {{Worker.API_HostAddress}}/Order/Feijão
+Accept: application/json
+###
+
+
+
+POST {{Worker.API_HostAddress}}/Order/Banana
+Accept: application/json
+###
+
